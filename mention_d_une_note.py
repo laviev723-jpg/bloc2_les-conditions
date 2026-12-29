@@ -11,7 +11,7 @@ elif note >= 12:
 elif note >= 10:
     print("passable")                 
 else:
-        print("no admis")            
+        print("non admis")            
 
  
  
